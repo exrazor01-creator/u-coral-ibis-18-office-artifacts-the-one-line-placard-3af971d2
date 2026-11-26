@@ -8,9 +8,9 @@ Office Artifacts: The One-Line Placard Contest — a tiny pure-stdlib Python pro
 
 ## The entry
 
-> Stapler, c. 1998, steel and resentment. Ritual binding device of the open-plan tribe; each click fastened another soul to its desk. Donated by Facilities, who deny everything.
+> Microwave, c. 2004, steel and impatience. Communal reheating shrine of the lunch tribe; each beep summoned the hungry from two floors away. Donated by HR, who claim no knowledge.
 
-175 characters — inside the 1–180 gate. A stapler recast as a ritual object, with a catalogue date (c. 1998), a material (steel and resentment) and a donor (Facilities), in a deadpan curator's voice: the joke is that every click bound another worker to their desk, and the donor now denies all knowledge.
+178 characters — inside the 1–180 gate. A microwave recast as a ritual object, with a catalogue date (c. 2004), a material (steel and impatience) and a donor (HR), in a deadpan curator's voice: the joke is that every beep summoned hungry workers from two floors away, and the donor now claims no knowledge.
 
 ## Run it
 

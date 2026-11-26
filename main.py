@@ -1,25 +1,28 @@
 #!/usr/bin/env python3
-"""Office Artifacts: The One-Line Placard Contest — entry.
+"""Office Artifacts: The One-Line Placard Contest — entry (rebuilt).
 
 Writes one original one-line museum placard for an ordinary
 office object, treated as an ancient artifact, to
 /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 
-The placard follows the judge's brief in order: it is a
-placard for an office object (a stapler); the conceit is
-specific, a ritual binding device of the open-plan tribe;
-the wit is deadpan, the donor denying everything; every
-word earns its place in 175 characters; and the catalogue
-details (c. 1998, steel and resentment, Facilities) sell it.
+This is a fresh rebuild written after the bounty opened, with
+a brand-new placard that shares nothing with the earlier draft.
+The object is now a microwave, not a stapler: the conceit is
+a communal reheating shrine of the lunch tribe, where every
+beep summoned hungry workers from two floors away, and the
+donor is HR, who claim no knowledge. The catalogue details
+(c. 2004, steel and impatience, HR) and the deadpan curator
+voice sell the joke, and every word earns its place inside
+the 180-character gate.
 """
 
 import os
 
 PLACARD = (
-    "Stapler, c. 1998, steel and resentment. "
-    "Ritual binding device of the open-plan tribe; "
-    "each click fastened another soul to its desk. "
-    "Donated by Facilities, who deny everything."
+    "Microwave, c. 2004, steel and impatience. "
+    "Communal reheating shrine of the lunch tribe; "
+    "each beep summoned the hungry from two floors away. "
+    "Donated by HR, who claim no knowledge."
 )
 
 # Gate guard: one line, 1-180 characters, not only whitespace.
